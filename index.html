@@ -1,0 +1,1484 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100e13">
+<meta name="description" content="Explore the Book of Enoch: its five sections, ancient manuscript history, Ethiopian preservation, historical context and 108-chapter reading library.">
+<title>THE BOOK OF ENOCH — The Forgotten Testament</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Crimson+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#100e13;
+  --panel:#19151d;
+  --panel2:#211b25;
+  --gold:#c6a66b;
+  --gold2:#e4c98f;
+  --cream:#e9dfcb;
+  --muted:#a69a89;
+  --purple:#654b79;
+  --line:rgba(198,166,107,.22);
+  --reader:#e9dfcb;
+  --readerText:#29231d;
+  --shadow:0 18px 55px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+  margin:0;background:var(--bg);color:var(--cream);
+  font-family:Inter,Arial,sans-serif;line-height:1.65;
+}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:var(--gold2)}
+img{max-width:100%;display:block}
+.container{width:min(1180px,92%);margin:auto}
+.eyebrow{
+  color:var(--gold);text-transform:uppercase;
+  letter-spacing:3px;font-size:.72rem;font-weight:700
+}
+h1,h2,h3,h4{font-family:Cinzel,serif;line-height:1.2}
+h2{font-size:clamp(1.7rem,4vw,2.8rem);margin:0 0 18px}
+h3{color:var(--gold2)}
+p{color:#c9bdad}
+.muted{color:var(--muted)}
+.gold{color:var(--gold2)}
+.section{padding:90px 0}
+.section-heading{max-width:760px;margin-bottom:38px}
+.section-heading p{font-size:1.05rem}
+.rule{height:1px;background:var(--line);margin:28px 0}
+
+/* NAVIGATION */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(16,14,19,.94);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line)
+}
+.nav{
+  min-height:76px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px
+}
+.brand{
+  font-family:Cinzel,serif;font-weight:700;
+  color:var(--gold2);letter-spacing:1.5px;
+  text-decoration:none;font-size:1rem
+}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{
+  color:var(--cream);text-decoration:none;font-size:.82rem;
+  transition:.2s
+}
+.nav-links a:hover{color:var(--gold2)}
+.menu-btn{
+  display:none;background:transparent;border:1px solid var(--line);
+  color:var(--cream);padding:8px 12px;border-radius:5px
+}
+
+/* HERO */
+.hero{
+  min-height:690px;display:flex;align-items:center;
+  position:relative;overflow:hidden;
+  background:
+    linear-gradient(90deg,rgba(12,10,14,.96) 0%,rgba(12,10,14,.82) 48%,rgba(12,10,14,.35) 100%),
+    linear-gradient(0deg,var(--bg),transparent 35%),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/BL_Or_485_f._102r.png")
+    center 35%/cover no-repeat;
+}
+.hero-content{max-width:760px;padding:90px 0}
+.hero h1{
+  font-size:clamp(2.8rem,7vw,6rem);
+  letter-spacing:2px;margin:18px 0;
+  color:#f0dfb8;text-shadow:0 5px 30px #000
+}
+.hero-subtitle{
+  font-family:"Crimson Pro",serif;font-size:1.45rem;
+  color:#e0d3c0;max-width:650px
+}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{
+  border:1px solid var(--gold);padding:13px 20px;
+  color:var(--gold2);background:transparent;
+  border-radius:3px;text-decoration:none;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-weight:700;transition:.2s
+}
+.btn.primary{background:var(--gold);color:#17120d}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.hero-note{font-size:.78rem;color:#c6b79f;margin-top:30px}
+
+/* INTRO */
+.intro-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;
+  gap:45px;align-items:center
+}
+.intro-image{
+  border:1px solid var(--line);padding:10px;
+  background:var(--panel);box-shadow:var(--shadow)
+}
+.intro-image img{width:100%;height:440px;object-fit:cover}
+.caption{font-size:.76rem;color:var(--muted);margin-top:9px}
+
+/* CARDS */
+.grid{display:grid;gap:20px}
+.grid.two{grid-template-columns:repeat(2,1fr)}
+.grid.three{grid-template-columns:repeat(3,1fr)}
+.grid.five{grid-template-columns:repeat(5,1fr)}
+.card{
+  background:var(--panel);border:1px solid var(--line);
+  padding:24px;border-radius:5px;box-shadow:var(--shadow)
+}
+.card p{font-size:.92rem}
+.card-number{font-family:Cinzel,serif;color:var(--gold);font-size:1.7rem}
+.card h3{font-size:1.05rem}
+.card-image{width:100%;height:210px;object-fit:cover;margin-bottom:18px}
+.tag{
+  display:inline-block;padding:5px 9px;border:1px solid var(--line);
+  color:var(--gold2);font-size:.7rem;letter-spacing:1px;
+  text-transform:uppercase;margin:3px
+}
+
+/* IMAGE GALLERY */
+.gallery{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:17px
+}
+.gallery figure{
+  margin:0;background:var(--panel);border:1px solid var(--line);
+  padding:9px
+}
+.gallery img{width:100%;height:290px;object-fit:cover}
+.gallery figcaption{padding:12px 5px 6px;font-size:.82rem;color:var(--muted)}
+.gallery strong{display:block;color:var(--gold2);margin-bottom:4px}
+
+/* TIMELINE */
+.timeline{border-left:1px solid var(--gold);margin:35px 0 0 12px;padding-left:28px}
+.event{position:relative;padding:0 0 32px}
+.event:before{
+  content:"";position:absolute;left:-34px;top:7px;
+  width:10px;height:10px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 15px var(--gold)
+}
+.event time{color:var(--gold);font-size:.8rem;font-weight:700}
+.event h3{margin:5px 0}
+
+/* READER */
+.reader-shell{
+  display:grid;grid-template-columns:290px 1fr;
+  border:1px solid var(--line);background:var(--panel);
+  min-height:700px
+}
+.reader-sidebar{
+  padding:22px;border-right:1px solid var(--line);
+  background:#151219
+}
+.reader-sidebar h3{font-size:1rem}
+.searchbox{
+  width:100%;padding:12px;background:#211c25;
+  border:1px solid var(--line);color:var(--cream);
+  outline:none;margin:10px 0 16px;border-radius:3px
+}
+.chapter-list{
+  max-height:550px;overflow:auto;display:grid;gap:5px;
+  padding-right:5px
+}
+.chapter-list button{
+  background:transparent;border:1px solid transparent;
+  color:#c8bdad;text-align:left;padding:9px 10px;
+  font-size:.82rem;border-radius:3px
+}
+.chapter-list button:hover,.chapter-list button.active{
+  background:#2b2230;border-color:var(--line);color:var(--gold2)
+}
+.chapter-list .group-label{
+  color:var(--gold);font-size:.7rem;letter-spacing:1.5px;
+  text-transform:uppercase;padding:16px 7px 5px
+}
+.reader-main{padding:clamp(20px,5vw,55px)}
+.reader-toolbar{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:10px;flex-wrap:wrap;margin-bottom:22px
+}
+.reader-toolbar button,.reader-controls button{
+  padding:9px 12px;background:#29212e;color:var(--cream);
+  border:1px solid var(--line);border-radius:3px
+}
+.reader-page{
+  background:var(--reader);color:var(--readerText);
+  padding:clamp(22px,5vw,55px);
+  min-height:420px;border-radius:2px;
+  box-shadow:0 15px 35px rgba(0,0,0,.22)
+}
+.reader-page h2{
+  color:#5a4026;text-align:center;
+  border-bottom:1px solid #c6b69b;padding-bottom:20px
+}
+.reader-page h3{color:#73522e}
+.reader-page p{
+  color:#30291f;font-family:"Crimson Pro",Georgia,serif;
+  font-size:1.23rem;line-height:1.85
+}
+.reader-page .placeholder{
+  font-family:Inter,sans-serif;font-size:.95rem;
+  line-height:1.6;color:#665846
+}
+.reader-controls{
+  display:flex;justify-content:space-between;
+  gap:10px;flex-wrap:wrap;margin-top:20px
+}
+.progress-track{
+  height:5px;background:#342c38;margin:15px 0 25px
+}
+.progress-fill{height:100%;width:0;background:var(--gold)}
+.reader-status{font-size:.78rem;color:var(--muted)}
+.hidden{display:none!important}
+
+/* FEATURE PANELS */
+.feature{
+  background:linear-gradient(130deg,#251c2d,#17131b);
+  border:1px solid var(--line);padding:35px;
+  margin:25px 0
+}
+.feature h3{font-size:1.35rem}
+.quote{
+  font-family:"Crimson Pro",serif;font-size:1.45rem;
+  color:var(--gold2);border-left:3px solid var(--gold);
+  padding:10px 0 10px 22px;margin:25px 0
+}
+.glossary-item{border-bottom:1px solid var(--line);padding:15px 0}
+.glossary-item strong{color:var(--gold2)}
+.quiz-question{padding:20px 0;border-bottom:1px solid var(--line)}
+.quiz-question label{display:block;margin:9px 0;color:#d4c8b8}
+.quiz-result{margin-top:20px;color:var(--gold2);font-weight:700}
+footer{
+  padding:55px 0;border-top:1px solid var(--line);
+  background:#0b090d;text-align:center
+}
+footer p{font-size:.82rem;color:var(--muted)}
+.smallprint{font-size:.78rem;color:var(--muted)}
+.back-top{
+  position:fixed;bottom:20px;right:20px;
+  background:var(--gold);color:#17120d;border:0;
+  width:42px;height:42px;border-radius:50%;font-size:1.2rem;
+  box-shadow:var(--shadow)
+}
+
+@media(max-width:900px){
+  .grid.five{grid-template-columns:repeat(2,1fr)}
+  .intro-grid{grid-template-columns:1fr}
+  .reader-shell{grid-template-columns:1fr}
+  .reader-sidebar{border-right:0;border-bottom:1px solid var(--line)}
+  .chapter-list{max-height:260px}
+}
+@media(max-width:650px){
+  .nav-links{
+    display:none;position:absolute;top:76px;left:0;right:0;
+    background:#151119;padding:20px;flex-direction:column;
+    align-items:flex-start;border-bottom:1px solid var(--line)
+  }
+  .nav-links.open{display:flex}
+  .menu-btn{display:block}
+  .hero{min-height:590px;background-position:60% center}
+  .hero-content{padding:65px 0}
+  .section{padding:65px 0}
+  .grid.two,.grid.three,.grid.five,.gallery{grid-template-columns:1fr}
+  .gallery img{height:260px}
+  .intro-image img{height:300px}
+  .reader-main{padding:15px}
+  .reader-page{padding:22px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home">THE FORGOTTEN SCROLLS</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#five-books">Five Books</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#history">History</a>
+      <a href="#reader">Read Enoch</a>
+      <a href="#study">Study Guide</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-content">
+    <span class="eyebrow">An ancient Jewish apocalyptic collection</span>
+    <h1>THE BOOK<br>OF ENOCH</h1>
+    <p class="hero-subtitle">
+      A journey through ancient visions, heavenly mysteries,
+      the Watchers, the history of humanity and the preservation
+      of a remarkable manuscript tradition.
+    </p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#reader">ENTER THE READER</a>
+      <a class="btn" href="#about">EXPLORE ITS HISTORY</a>
+    </div>
+    <p class="hero-note">
+      A digital study library — historical context, manuscript imagery
+      and a 108-chapter reading collection.
+    </p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container intro-grid">
+    <div>
+      <span class="eyebrow">01 — Introduction</span>
+      <h2>A TEXT THAT CROSSED CENTURIES</h2>
+      <p>
+        The Book of Enoch, commonly called <em>1 Enoch</em>, is an ancient
+        Jewish apocalyptic collection associated with the figure Enoch,
+        who appears briefly in the Book of Genesis.
+      </p>
+      <p>
+        Rather than being composed as one continuous work at one moment,
+        1 Enoch brings together several literary compositions. These
+        writings explore divine judgment, rebellious heavenly beings,
+        visions of the cosmos, the fate of the righteous and the future
+        of the world.
+      </p>
+      <p>
+        Its complete text has been preserved in the classical Ethiopian
+        language Ge'ez. Fragments in Aramaic were also discovered among
+        the Dead Sea Scrolls, showing that parts of the collection
+        circulated in antiquity.
+      </p>
+      <div class="quote">
+        The story of Enoch is also a story about how ancient writings
+        were copied, preserved, translated and remembered.
+      </div>
+      <span class="tag">Ancient literature</span>
+      <span class="tag">Second Temple Judaism</span>
+      <span class="tag">Ge'ez tradition</span>
+    </div>
+    <div class="intro-image">
+      <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/BL_Or_485_f._102r.png"
+        alt="Sixteenth-century Ge'ez manuscript page of the Book of Enoch"
+        loading="lazy">
+      <div class="caption">
+        Ethiopian Book of Enoch manuscript, British Library Or. 485,
+        folio 102r, sixteenth century.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIVE BOOKS -->
+<section class="section" id="five-books" style="background:#151119">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">02 — Structure</span>
+      <h2>THE FIVE GREAT SECTIONS</h2>
+      <p>
+        The traditional 108-chapter arrangement is commonly divided
+        into five major literary sections. Their composition histories
+        and dates are not identical.
+      </p>
+    </div>
+    <div class="grid five">
+      <article class="card">
+        <div class="card-number">I</div>
+        <h3>Book of the Watchers</h3>
+        <p><strong>Chapters 1–36</strong></p>
+        <p>
+          Enoch's visions, the rebellion of the Watchers, the origin
+          of the Nephilim tradition, judgment and journeys through
+          extraordinary regions of the cosmos.
+        </p>
+      </article>
+      <article class="card">
+        <div class="card-number">II</div>
+        <h3>Parables of Enoch</h3>
+        <p><strong>Chapters 37–71</strong></p>
+        <p>
+          Parables about judgment, the righteous, the wicked and
+          a mysterious chosen figure often discussed as the
+          Son of Man.
+        </p>
+      </article>
+      <article class="card">
+        <div class="card-number">III</div>
+        <h3>Astronomical Book</h3>
+        <p><strong>Chapters 72–82</strong></p>
+        <p>
+          A description of the movements of the sun, moon, stars,
+          heavenly gates and the calendar.
+        </p>
+      </article>
+      <article class="card">
+        <div class="card-number">IV</div>
+        <h3>Dream Visions</h3>
+        <p><strong>Chapters 83–90</strong></p>
+        <p>
+          Symbolic dreams that portray human history through
+          visionary imagery, including the famous animal vision.
+        </p>
+      </article>
+      <article class="card">
+        <div class="card-number">V</div>
+        <h3>Epistle of Enoch</h3>
+        <p><strong>Chapters 91–108</strong></p>
+        <p>
+          Teachings, warnings, wisdom, judgment and hope for
+          future generations.
+        </p>
+      </article>
+    </div>
+    <p class="smallprint">
+      Section divisions follow a widely used scholarly arrangement.
+      Individual editions may differ in chapter numbering and headings.
+    </p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">03 — Visual archive</span>
+      <h2>MANUSCRIPTS & THE ANCIENT WORLD</h2>
+      <p>
+        Historical photographs are presented separately from
+        artistic reconstructions. A manuscript photograph is evidence
+        of a physical object; an illustration is an interpretation.
+      </p>
+    </div>
+
+    <div class="gallery">
+      <figure>
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/BL_Or_485_f._102r.png"
+          alt="Ge'ez Book of Enoch manuscript page"
+          loading="lazy">
+        <figcaption>
+          <strong>The Ge'ez Enoch manuscript</strong>
+          A page from the Ethiopian manuscript tradition.
+        </figcaption>
+      </figure>
+      <figure>
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Dead_Sea_Scrolls_01.jpg"
+          alt="Photograph of Dead Sea Scroll manuscript fragments"
+          loading="lazy">
+        <figcaption>
+          <strong>The Dead Sea Scrolls</strong>
+          Manuscripts associated with the Qumran discoveries.
+        </figcaption>
+      </figure>
+      <figure>
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Ethiopian%2C_Illuminated_Manuscript%2C_18th_century.jpg"
+          alt="Ethiopian illuminated manuscript"
+          loading="lazy">
+        <figcaption>
+          <strong>Ethiopian manuscript art</strong>
+          An eighteenth-century illuminated manuscript.
+        </figcaption>
+      </figure>
+    </div>
+    <p class="smallprint">
+      Image credits and reuse terms should be checked against each
+      Wikimedia Commons file page before public distribution.
+      Images are loaded from Wikimedia Commons; the chapter text is not.
+    </p>
+  </div>
+</section>
+
+<!-- WATCHERS -->
+<section class="section" style="background:#151119">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">04 — Major themes</span>
+      <h2>THE WATCHERS & THE REBELLION</h2>
+      <p>
+        One of the most influential narratives in 1 Enoch appears
+        in the Book of the Watchers.
+      </p>
+    </div>
+    <div class="grid two">
+      <article class="card">
+        <h3>Who are the Watchers?</h3>
+        <p>
+          In the narrative, the Watchers are heavenly beings who
+          descend to earth. A group of them transgresses the
+          boundaries between the heavenly and human worlds.
+        </p>
+        <p>
+          Their story expands upon a brief and difficult passage
+          in Genesis 6:1–4. Scholars study how this tradition
+          developed and how it was interpreted in later literature.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Who are the Nephilim?</h3>
+        <p>
+          The Nephilim appear in Genesis 6:4 and are mentioned
+          again in Numbers 13:33. In 1 Enoch, the story is developed
+          into a larger account involving the offspring of the
+          Watchers and human women.
+        </p>
+        <p>
+          Interpretations differ across Jewish and Christian
+          traditions. The website distinguishes what the text
+          says from later explanations.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Forbidden knowledge</h3>
+        <p>
+          The Watchers narrative associates certain heavenly
+          beings with the transmission of knowledge and skills
+          that contribute to corruption and disorder.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Judgment and restoration</h3>
+        <p>
+          The narrative presents judgment as a response to
+          violence, injustice and the disruption of the
+          proper order of creation.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ENOCH'S JOURNEYS -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">05 — Visionary geography</span>
+      <h2>ENOCH'S HEAVENLY JOURNEYS</h2>
+      <p>
+        The text describes a visionary cosmos containing places
+        of judgment, storehouses of natural phenomena, heavenly
+        bodies and regions associated with the dead.
+      </p>
+    </div>
+    <div class="grid three">
+      <article class="card">
+        <h3>Cosmic gates</h3>
+        <p>
+          The Astronomical Book describes gates and pathways
+          through which the sun and moon are said to travel.
+          These descriptions belong to an ancient cosmological
+          framework, not modern astronomy.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Places of judgment</h3>
+        <p>
+          Enoch's visions include locations associated with
+          confinement, judgment and the consequences of
+          rebellion.
+        </p>
+      </article>
+      <article class="card">
+        <h3>The heavenly order</h3>
+        <p>
+          Angels, stars and other heavenly beings appear in
+          an ordered universe where their roles and boundaries
+          carry religious meaning.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DEAD SEA SCROLLS -->
+<section class="section" id="history" style="background:#151119">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">06 — Manuscript history</span>
+      <h2>THE DEAD SEA SCROLLS</h2>
+      <p>
+        The discovery of manuscripts near Qumran transformed
+        modern study of ancient Jewish literature.
+      </p>
+    </div>
+    <div class="intro-grid">
+      <div>
+        <p>
+          Beginning in 1947, ancient manuscripts and fragments
+          were found in caves near the Dead Sea. The discoveries
+          included biblical texts, community writings and other
+          Jewish works from the Second Temple period.
+        </p>
+        <p>
+          Aramaic fragments of several sections of 1 Enoch were
+          among the discoveries. The Parables of Enoch are not
+          represented in the known Qumran fragments.
+        </p>
+        <p>
+          These manuscripts demonstrate that Enochic writings
+          circulated in Jewish communities long before the
+          surviving complete Ge'ez copies.
+        </p>
+      </div>
+      <div class="intro-image">
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Dead_Sea_Scroll_fragment_with_Hebrew_text%2C_Wadi_Qumran%2C_Cave_IV%2C_50_BC_to_50_AD%2C_parchment_and_ink_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07748.JPG"
+          alt="Dead Sea Scroll fragment with Hebrew writing"
+          loading="lazy">
+        <div class="caption">
+          A Dead Sea Scroll fragment photographed at the
+          Oriental Institute Museum, University of Chicago.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ETHIOPIAN PRESERVATION -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">07 — Preservation</span>
+      <h2>THE ETHIOPIAN TRADITION</h2>
+    </div>
+    <div class="grid two">
+      <article class="card">
+        <h3>Ge'ez: the language of preservation</h3>
+        <p>
+          The complete 1 Enoch text survives in Ge'ez, the classical
+          Ethiopian language used in the liturgical life of the
+          Ethiopian Orthodox Tewahedo Church.
+        </p>
+        <p>
+          The manuscript tradition is essential to the survival
+          of the work. Without it, modern readers would have only
+          incomplete witnesses to much of the collection.
+        </p>
+      </article>
+      <article class="card">
+        <h3>A living religious tradition</h3>
+        <p>
+          1 Enoch is part of the biblical canon of the Ethiopian
+          Orthodox Tewahedo Church. Its status in this tradition
+          should not be generalized to every Christian church.
+        </p>
+        <p>
+          Ethiopian manuscript culture deserves to be studied
+          in its own historical and religious context, not merely
+          as a footnote to European discoveries.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section" id="timeline" style="background:#151119">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">08 — Historical timeline</span>
+      <h2>ACROSS THE CENTURIES</h2>
+      <p>
+        The dates below are approximate. The individual sections
+        of 1 Enoch were composed and transmitted over time.
+      </p>
+    </div>
+    <div class="timeline">
+      <div class="event">
+        <time>3rd century BCE — approximate</time>
+        <h3>Early Enochic compositions</h3>
+        <p>
+          Some of the oldest material associated with 1 Enoch
+          takes shape in the Second Temple period.
+        </p>
+      </div>
+      <div class="event">
+        <time>2nd century BCE — approximate</time>
+        <h3>Further collections develop</h3>
+        <p>
+          Enochic traditions expand and circulate in different
+          literary forms.
+        </p>
+      </div>
+      <div class="event">
+        <time>2nd–1st centuries BCE</time>
+        <h3>Manuscript circulation</h3>
+        <p>
+          Aramaic Enoch manuscripts are copied and preserved
+          among the writings later found at Qumran.
+        </p>
+      </div>
+      <div class="event">
+        <time>1947 onward</time>
+        <h3>Qumran discoveries</h3>
+        <p>
+          The Dead Sea Scroll discoveries bring ancient Enochic
+          fragments into modern scholarly study.
+        </p>
+      </div>
+      <div class="event">
+        <time>Modern scholarship</time>
+        <h3>Critical editions and research</h3>
+        <p>
+          Scholars compare Ge'ez, Greek and Aramaic witnesses
+          to reconstruct the history of the text.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- READER -->
+<section class="section" id="reader">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">09 — Complete reading library</span>
+      <h2>READ THE 108 CHAPTERS</h2>
+      <p>
+        Choose a section or chapter. Your reading progress and
+        bookmarks are saved in this browser.
+      </p>
+    </div>
+
+    <div class="reader-shell">
+      <aside class="reader-sidebar">
+        <h3>CHAPTER INDEX</h3>
+        <input
+          class="searchbox"
+          id="chapterSearch"
+          type="search"
+          placeholder="Search chapters..."
+          aria-label="Search chapters">
+        <div class="reader-status" id="chapterCount">108 chapters</div>
+        <div class="chapter-list" id="chapterList"></div>
+      </aside>
+
+      <div class="reader-main">
+        <div class="reader-toolbar">
+          <span class="eyebrow" id="readerPart">BOOK OF ENOCH</span>
+          <div>
+            <button id="bookmarkBtn" type="button">☆ Bookmark</button>
+            <button id="fontDown" type="button" aria-label="Decrease text size">A−</button>
+            <button id="fontUp" type="button" aria-label="Increase text size">A+</button>
+          </div>
+        </div>
+
+        <div class="progress-track" aria-label="Reading progress">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <article class="reader-page" id="readerPage" aria-live="polite">
+          <h2>Welcome to the Reader</h2>
+          <p class="placeholder">
+            Select a chapter from the index. The reader loads chapter
+            content from your own local chapters/enoch-chapters.json file.
+          </p>
+        </article>
+
+        <div class="reader-controls">
+          <button id="prevBtn" type="button">← Previous</button>
+          <span class="reader-status" id="readStatus">Select a chapter</span>
+          <button id="nextBtn" type="button">Next →</button>
+        </div>
+      </div>
+    </div>
+    <p class="smallprint">
+      The chapter text file must contain the full text of the chapters.
+      This HTML file provides the reader and navigation, not the
+      underlying translation itself.
+    </p>
+  </div>
+</section>
+
+<!-- STUDY GUIDE -->
+<section class="section" id="study" style="background:#151119">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">10 — Study archive</span>
+      <h2>UNDERSTANDING THE TEXT</h2>
+      <p>
+        Explore major themes and terms used in discussions
+        of 1 Enoch.
+      </p>
+    </div>
+
+    <div class="grid two">
+      <article class="card">
+        <h3>Apocalyptic literature</h3>
+        <p>
+          A literary form that uses visions, symbolic journeys,
+          heavenly revelations and scenes of judgment to interpret
+          the meaning of history and the future.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Second Temple Judaism</h3>
+        <p>
+          The broad historical period between the rebuilding
+          of the Jerusalem Temple and its destruction in 70 CE.
+          Many of the traditions found in Enochic literature
+          developed in this world.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Textual transmission</h3>
+        <p>
+          The process through which a text is copied, translated,
+          edited and preserved. Different manuscripts can contain
+          variations in wording and arrangement.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Canon and religious tradition</h3>
+        <p>
+          A canon is a collection of writings recognized as
+          authoritative by a religious community. Different
+          communities have different canons.
+        </p>
+      </article>
+    </div>
+
+    <div class="feature">
+      <h3>Important historical distinction</h3>
+      <p>
+        The Book of Enoch is an ancient religious text. Its
+        descriptions of angels, cosmic structures and judgment
+        are studied as literature, theology and historical
+        evidence of ancient beliefs. They should not automatically
+        be presented as verified scientific or archaeological facts.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- GLOSSARY -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">11 — Reference</span>
+      <h2>GLOSSARY OF IMPORTANT TERMS</h2>
+    </div>
+
+    <div class="glossary-item">
+      <strong>Enoch</strong>
+      <p>A figure in Genesis who becomes the central visionary
+      and recipient of revelations in 1 Enoch.</p>
+    </div>
+    <div class="glossary-item">
+      <strong>Watchers</strong>
+      <p>Heavenly beings who appear prominently in the Book
+      of the Watchers.</p>
+    </div>
+    <div class="glossary-item">
+      <strong>Nephilim</strong>
+      <p>Figures mentioned in Genesis 6:4 and developed in
+      later interpretive traditions.</p>
+    </div>
+    <div class="glossary-item">
+      <strong>Ge'ez</strong>
+      <p>The classical Ethiopian language in which the complete
+      1 Enoch collection has been preserved.</p>
+    </div>
+    <div class="glossary-item">
+      <strong>Qumran</strong>
+      <p>The area near the Dead Sea associated with the caves
+      in which the Dead Sea Scrolls were discovered.</p>
+    </div>
+    <div class="glossary-item">
+      <strong>Apocalypse</strong>
+      <p>A kind of revelatory literature involving visions
+      that disclose heavenly or hidden realities.</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="section" style="background:#151119">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">12 — Test your knowledge</span>
+      <h2>THE ENOCH KNOWLEDGE CHALLENGE</h2>
+      <p>Try these questions about the history and structure of 1 Enoch.</p>
+    </div>
+
+    <form id="quizForm" class="card">
+      <div class="quiz-question">
+        <strong>1. In which language is the complete text of 1 Enoch preserved?</strong>
+        <label><input type="radio" name="q1" value="a"> Greek</label>
+        <label><input type="radio" name="q1" value="b"> Ge'ez</label>
+        <label><input type="radio" name="q1" value="c"> Latin</label>
+      </div>
+      <div class="quiz-question">
+        <strong>2. How many major sections are commonly identified in 1 Enoch?</strong>
+        <label><input type="radio" name="q2" value="a"> Three</label>
+        <label><input type="radio" name="q2" value="b"> Five</label>
+        <label><input type="radio" name="q2" value="c"> Seven</label>
+      </div>
+      <div class="quiz-question">
+        <strong>3. Where were important Aramaic Enoch fragments discovered?</strong>
+        <label><input type="radio" name="q3" value="a"> Qumran</label>
+        <label><input type="radio" name="q3" value="b"> Rome</label>
+        <label><input type="radio" name="q3" value="c"> Athens</label>
+      </div>
+      <div class="quiz-question">
+        <strong>4. Which section contains the astronomical descriptions?</strong>
+        <label><input type="radio" name="q4" value="a"> Dream Visions</label>
+        <label><input type="radio" name="q4" value="b"> Book of the Watchers</label>
+        <label><input type="radio" name="q4" value="c"> Astronomical Book</label>
+      </div>
+      <button class="btn primary" type="submit">CHECK MY ANSWERS</button>
+      <div class="quiz-result" id="quizResult" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<!-- SOURCES -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">13 — Further study</span>
+      <h2>RESEARCH & SOURCE NOTES</h2>
+      <p>
+        Use scholarly editions, manuscript catalogues and
+        academic introductions when studying the text.
+      </p>
+    </div>
+    <div class="grid two">
+      <article class="card">
+        <h3>Textual scholarship</h3>
+        <p>
+          The Online Critical Pseudepigrapha provides scholarly
+          resources for ancient Jewish and Christian texts.
+        </p>
+        <a href="https://www.pseudepigrapha.com/" target="_blank" rel="noopener noreferrer">
+          Explore textual scholarship ↗
+        </a>
+      </article>
+      <article class="card">
+        <h3>British Library manuscript</h3>
+        <p>
+          British Library catalogue records document Ethiopian
+          Ge'ez manuscripts, including manuscripts containing
+          the Book of Enoch.
+        </p>
+        <a href="https://searcharchives.bl.uk/" target="_blank" rel="noopener noreferrer">
+          Explore the manuscript catalogue ↗
+        </a>
+      </article>
+      <article class="card">
+        <h3>Dead Sea Scrolls</h3>
+        <p>
+          The Qumran discoveries provide important witnesses
+          to ancient Enochic literature.
+        </p>
+        <a href="https://www.deadseascrolls.org.il/" target="_blank" rel="noopener noreferrer">
+          Explore the Dead Sea Scrolls Digital Library ↗
+        </a>
+      </article>
+      <article class="card">
+        <h3>Manuscript images</h3>
+        <p>
+          The images in this gallery are drawn from Wikimedia
+          Commons. Review each file's credit and licence before
+          reusing it in a public release.
+        </p>
+        <a href="https://commons.wikimedia.org/wiki/Category:Book_of_Enoch" target="_blank" rel="noopener noreferrer">
+          Explore the image collection ↗
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="brand">THE BOOK OF ENOCH</div>
+    <p>THE FORGOTTEN SCROLLS — A DIGITAL HISTORICAL LIBRARY</p>
+    <p>
+      Educational and historical resource. Religious interpretations
+      are presented with respect for the traditions in which they belong.
+    </p>
+    <p>© <span id="year"></span> THE FORGOTTEN SCROLLS</p>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script>
+"use strict";
+
+/* -----------------------------------------
+   SITE DATA
+----------------------------------------- */
+
+const parts = [
+  {name:"BOOK OF THE WATCHERS",start:1,end:36},
+  {name:"PARABLES OF ENOCH",start:37,end:71},
+  {name:"ASTRONOMICAL BOOK",start:72,end:82},
+  {name:"DREAM VISIONS",start:83,end:90},
+  {name:"EPISTLE OF ENOCH",start:91,end:108}
+];
+
+const chapterTitles = {
+  1:"The Blessing of Enoch",
+  2:"The Order of Creation",
+  3:"The Trees and Seasons",
+  4:"The Works of Nature",
+  5:"The Fate of the Righteous",
+  6:"The Descent of the Watchers",
+  7:"The Giants and Their Violence",
+  8:"Forbidden Arts and Knowledge",
+  9:"The Heavenly Appeal",
+  10:"The Judgment of the Watchers",
+  11:"The Promise of Restoration",
+  12:"Enoch Among the Watchers",
+  13:"Enoch's Message",
+  14:"The Vision of the Heavenly House",
+  15:"The Spirits and the Giants",
+  16:"The Judgment Pronounced",
+  17:"The First Heavenly Journey",
+  18:"The Storehouses of the Universe",
+  19:"The Fate of the Watchers",
+  20:"The Names of the Holy Angels",
+  21:"The Place of Judgment",
+  22:"The Places of the Dead",
+  23:"The Burning Mountain",
+  24:"The Fragrant Tree",
+  25:"The Tree of Life",
+  26:"The Blessed Mountain",
+  27:"The Valley of Judgment",
+  28:"The Journey Through the Desert",
+  29:"The Trees of the Earth",
+  30:"The Fragrant Plants",
+  31:"The Mountains and Valleys",
+  32:"The Garden of Righteousness",
+  33:"The Ends of the Earth",
+  34:"The Northern Regions",
+  35:"The Western Regions",
+  36:"The Eastern Regions",
+  37:"The Introduction to the Parables",
+  38:"The Dwelling of the Righteous",
+  39:"The Blessed Habitations",
+  40:"The Four Presences",
+  41:"The Mysteries of Heaven",
+  42:"Wisdom and Iniquity",
+  43:"The Stars and Their Names",
+  44:"The Powers of the Stars",
+  45:"The First Parable",
+  46:"The Ancient of Days",
+  47:"The Prayer of the Righteous",
+  48:"The Fountain of Righteousness",
+  49:"Wisdom and Power",
+  50:"The Repentance of the Nations",
+  51:"The Resurrection of the Dead",
+  52:"The Mountains of Metal",
+  53:"The Valley of Judgment",
+  54:"The Chains of Judgment",
+  55:"The Promise to Noah",
+  56:"The Nations and Their Armies",
+  57:"The Return of the Exiles",
+  58:"The Hope of the Righteous",
+  59:"The Mysteries of Thunder",
+  60:"The Great Earthquake",
+  61:"The Angels of Measure",
+  62:"The Judgment of Kings",
+  63:"The Cry of the Powerful",
+  64:"The Fallen Angels",
+  65:"Noah and the Coming Flood",
+  66:"The Angels of the Waters",
+  67:"The Fiery Valleys",
+  68:"The Names of the Watchers",
+  69:"The Heavenly Oaths",
+  70:"The Translation of Enoch",
+  71:"The Final Vision of Enoch",
+  72:"The Gates of the Sun",
+  73:"The Moon and Its Phases",
+  74:"The Lunar Calendar",
+  75:"The Heavenly Powers",
+  76:"The Twelve Winds",
+  77:"The Four Directions",
+  78:"The Sun and Moon",
+  79:"The Heavenly Order",
+  80:"The Disorder of the World",
+  81:"The Heavenly Tablets",
+  82:"The Duties of the Stars",
+  83:"The First Dream",
+  84:"Enoch's Prayer",
+  85:"The Second Dream Begins",
+  86:"The Fallen Stars",
+  87:"The Heavenly Beings",
+  88:"The Judgment of the Stars",
+  89:"The History of Humanity",
+  90:"The Final Judgment Vision",
+  91:"Enoch's Teaching",
+  92:"The Book of Wisdom",
+  93:"The Weeks of History",
+  94:"Warnings to the Wicked",
+  95:"A Lament for the Oppressed",
+  96:"Hope for the Righteous",
+  97:"The Fate of the Wicked",
+  98:"The Source of Sin",
+  99:"Warnings Against Injustice",
+  100:"The Day of Judgment",
+  101:"The Power of Creation",
+  102:"The Hope of the Righteous Dead",
+  103:"The Future of the Faithful",
+  104:"The Promise of Heavenly Reward",
+  105:"The Promise to the Righteous",
+  106:"The Birth of Noah",
+  107:"Noah's Preservation",
+  108:"The Final Exhortation"
+};
+
+/* -----------------------------------------
+   LOCAL STORAGE
+----------------------------------------- */
+
+const STORAGE = {
+  bookmarks:"enoch_bookmarks_v1",
+  visited:"enoch_visited_v1"
+};
+
+function readStorage(key){
+  try{
+    const value = JSON.parse(localStorage.getItem(key) || "[]");
+    return Array.isArray(value) ? value : [];
+  }catch(error){
+    return [];
+  }
+}
+
+function writeStorage(key,value){
+  try{
+    localStorage.setItem(key,JSON.stringify(value));
+  }catch(error){
+    console.warn("Browser storage is unavailable.");
+  }
+}
+
+let bookmarks = readStorage(STORAGE.bookmarks);
+let visited = readStorage(STORAGE.visited);
+let currentChapter = 0;
+let chapterData = {};
+let fontSize = 1.23;
+
+/* -----------------------------------------
+   BUILD CHAPTER INDEX
+----------------------------------------- */
+
+const chapterList = document.getElementById("chapterList");
+const chapterSearch = document.getElementById("chapterSearch");
+
+function getPart(chapter){
+  return parts.find(p=>chapter>=p.start && chapter<=p.end);
+}
+
+function buildChapterList(filter=""){
+  chapterList.innerHTML = "";
+  const query = filter.trim().toLowerCase();
+  let shown = 0;
+
+  parts.forEach(part=>{
+    const matching = [];
+    for(let n=part.start;n<=part.end;n++){
+      const title = chapterTitles[n] || `Chapter ${n}`;
+      const searchable = `${n} ${title} ${part.name}`.toLowerCase();
+      if(!query || searchable.includes(query)) matching.push(n);
+    }
+
+    if(!matching.length) return;
+
+    const label = document.createElement("div");
+    label.className = "group-label";
+    label.textContent = part.name;
+    chapterList.appendChild(label);
+
+    matching.forEach(n=>{
+      shown++;
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = `Chapter ${n} — ${chapterTitles[n] || "Untitled"}`;
+      button.dataset.chapter = n;
+      button.classList.toggle("active",n===currentChapter);
+      button.addEventListener("click",()=>loadChapter(n));
+      chapterList.appendChild(button);
+    });
+  });
+
+  document.getElementById("chapterCount").textContent =
+    `${shown} of 108 chapters shown`;
+}
+
+chapterSearch.addEventListener("input",e=>{
+  buildChapterList(e.target.value);
+});
+
+/* -----------------------------------------
+   LOAD LOCAL CHAPTER DATA
+   Expected JSON format:
+   {
+     "1": {
+       "title": "Chapter title",
+       "text": "Full chapter text..."
+     }
+   }
+----------------------------------------- */
+
+async function loadChapterFile(){
+  const page = document.getElementById("readerPage");
+
+  try{
+    const response = await fetch("./chapters/enoch-chapters.json");
+
+    if(!response.ok){
+      throw new Error("Local chapter file not found");
+    }
+
+    chapterData = await response.json();
+
+    if(!chapterData || typeof chapterData !== "object"){
+      throw new Error("Invalid chapter data");
+    }
+
+    if(currentChapter){
+      renderChapter(currentChapter);
+    }
+  }catch(error){
+    page.innerHTML = `
+      <h2>Chapter collection not loaded</h2>
+      <p class="placeholder">
+        The reader is ready, but the local chapter file has not
+        been found. Create the file:
+        <strong>chapters/enoch-chapters.json</strong>
+        and place the full chapter text inside it.
+      </p>
+      <p class="placeholder">
+        This website does not download chapter text from an external
+        reading site. Your chapter collection belongs in your own
+        project folder.
+      </p>
+    `;
+    document.getElementById("readStatus").textContent =
+      "Local chapter file missing";
+  }
+}
+
+/* -----------------------------------------
+   DISPLAY CHAPTER
+----------------------------------------- */
+
+function renderChapter(n){
+  const page = document.getElementById("readerPage");
+  const record = chapterData[String(n)];
+  const part = getPart(n);
+
+  document.getElementById("readerPart").textContent =
+    part ? part.name : "BOOK OF ENOCH";
+
+  if(!record || !record.text){
+    page.innerHTML = `
+      <h2>Chapter ${n}</h2>
+      <p class="placeholder">
+        The text for this chapter has not yet been added to your
+        local chapter collection.
+      </p>
+      <p class="placeholder">
+        Add the complete text to the chapter ${n} entry in
+        chapters/enoch-chapters.json.
+      </p>
+    `;
+    return;
+  }
+
+  const title = record.title || chapterTitles[n] || `Chapter ${n}`;
+
+  page.replaceChildren();
+
+  const heading = document.createElement("h2");
+  heading.textContent = `CHAPTER ${n}`;
+  page.appendChild(heading);
+
+  const subheading = document.createElement("h3");
+  subheading.style.textAlign = "center";
+  subheading.textContent = title;
+  page.appendChild(subheading);
+
+  const text = String(record.text);
+  const paragraphs = text.split(/\n\s*\n/);
+
+  paragraphs.forEach(paragraph=>{
+    const p = document.createElement("p");
+    p.textContent = paragraph.trim();
+    p.style.fontSize = `${fontSize}rem`;
+    if(p.textContent) page.appendChild(p);
+  });
+}
+
+function loadChapter(n){
+  if(n<1 || n>108) return;
+
+  currentChapter = n;
+
+  if(!visited.includes(n)){
+    visited.push(n);
+    writeStorage(STORAGE.visited,visited);
+  }
+
+  buildChapterList(chapterSearch.value);
+  renderChapter(n);
+  updateProgress();
+
+  document.getElementById("readStatus").textContent =
+    `Chapter ${n} of 108`;
+
+  document.getElementById("reader").scrollIntoView({
+    behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "auto" : "smooth"
+  });
+}
+
+function updateProgress(){
+  const percent = Math.round((visited.length/108)*100);
+  document.getElementById("progressFill").style.width =
+    `${percent}%`;
+}
+
+/* -----------------------------------------
+   PREVIOUS / NEXT
+----------------------------------------- */
+
+document.getElementById("prevBtn").addEventListener("click",()=>{
+  if(currentChapter>1) loadChapter(currentChapter-1);
+});
+
+document.getElementById("nextBtn").addEventListener("click",()=>{
+  if(currentChapter<108) loadChapter(currentChapter+1);
+});
+
+/* -----------------------------------------
+   BOOKMARKS
+----------------------------------------- */
+
+const bookmarkBtn = document.getElementById("bookmarkBtn");
+
+function updateBookmarkButton(){
+  const saved = bookmarks.includes(currentChapter);
+  bookmarkBtn.textContent = saved ? "★ Bookmarked" : "☆ Bookmark";
+}
+
+bookmarkBtn.addEventListener("click",()=>{
+  if(!currentChapter) return;
+
+  if(bookmarks.includes(currentChapter)){
+    bookmarks = bookmarks.filter(n=>n!==currentChapter);
+  }else{
+    bookmarks.push(currentChapter);
+  }
+
+  writeStorage(STORAGE.bookmarks,bookmarks);
+  updateBookmarkButton();
+});
+
+document.getElementById("readerPage").addEventListener("click",()=>{
+  updateBookmarkButton();
+});
+
+/* -----------------------------------------
+   FONT SIZE
+----------------------------------------- */
+
+document.getElementById("fontUp").addEventListener("click",()=>{
+  fontSize = Math.min(1.8,fontSize+.1);
+  if(currentChapter) renderChapter(currentChapter);
+});
+
+document.getElementById("fontDown").addEventListener("click",()=>{
+  fontSize = Math.max(.9,fontSize-.1);
+  if(currentChapter) renderChapter(currentChapter);
+});
+
+/* -----------------------------------------
+   QUIZ
+----------------------------------------- */
+
+document.getElementById("quizForm").addEventListener("submit",event=>{
+  event.preventDefault();
+
+  const answers = {
+    q1:"b",
+    q2:"b",
+    q3:"a",
+    q4:"c"
+  };
+
+  let score = 0;
+
+  Object.entries(answers).forEach(([question,answer])=>{
+    const selected = document.querySelector(
+      `input[name="${question}"]:checked`
+    );
+    if(selected && selected.value===answer) score++;
+  });
+
+  document.getElementById("quizResult").textContent =
+    `You scored ${score} out of 4. ` +
+    (score===4 ? "Excellent work!" : "Keep studying and try again.");
+});
+
+/* -----------------------------------------
+   MOBILE NAVIGATION
+----------------------------------------- */
+
+document.getElementById("menuBtn").addEventListener("click",()=>{
+  document.getElementById("navLinks").classList.toggle("open");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link=>{
+  link.addEventListener("click",()=>{
+    document.getElementById("navLinks").classList.remove("open");
+  });
+});
+
+/* -----------------------------------------
+   BACK TO TOP
+----------------------------------------- */
+
+document.getElementById("backTop").addEventListener("click",()=>{
+  window.scrollTo({
+    top:0,
+    behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "auto" : "smooth"
+  });
+});
+
+/* -----------------------------------------
+   INITIALISE
+----------------------------------------- */
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+buildChapterList();
+updateProgress();
+loadChapterFile();
+
+</script>
+</body>
+</html>
